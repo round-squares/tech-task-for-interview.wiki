@@ -25,7 +25,7 @@ COOLDOWN_DURATION=30 # полминуты обратного отсчета
 
 ### Бекенд
 
-Бекенд на postgres, nodejs и typescript(с включенным strict). ORM на выбор: sequelize, drizzle, prisma, typeorm. 
+Бекенд на postgres, nodejs и typescript(с включенным strict). ORM на выбор: sequelize, drizzle, prisma, typeorm. API framework на выбор Fastify, Nest.
 
 **Когда происходит тап по гусю нужно обеспечить консистентность данных, корректность расчета очков(учесть возможные race conditions) и состояния раунда**.
 Например:
